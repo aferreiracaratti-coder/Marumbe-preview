@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Marumbé - peças únicas, moda autoral, custom e upcycle feito à mão." />
+  <title>Marumbé | peças únicas / moda autoral</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand-mark" href="#inicio" aria-label="Marumbé início">Marumbé</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#pecas">peças</a>
+      <a href="#marca">sobre</a>
+      <a href="#contato">contato</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero section-reveal" aria-label="Marumbé coleção autoral">
+      <img class="hero-image" src="assets/images/producto-2-conjunto-upcycling.jpg" alt="Conjunto autoral Marumbé com saia camuflada e top artesanal" />
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">drop artesanal / one of one</p>
+        <h1>Marumbé</h1>
+        <p class="hero-subtitle">peças únicas / moda autoral</p>
+        <a class="btn primary" href="#pecas">ver peças</a>
+      </div>
+
+      <div class="hero-index" aria-hidden="true">
+        <span>custom</span>
+        <span>upcycle</span>
+        <span>feito à mão</span>
+      </div>
+    </section>
+
+    <section class="intro-strip section-reveal" aria-label="Valores da marca">
+      <p>peças únicas</p>
+      <p>custom / upcycle</p>
+      <p>feito à mão</p>
+      <p>identidade própria</p>
+    </section>
+
+    <section id="pecas" class="products-section section-reveal">
+      <div class="section-heading">
+        <p class="eyebrow">galeria disponível</p>
+        <h2>peças de<br />arquivo</h2>
+        <p>Uma seleção de roupas transformadas em objeto: cortes irregulares, metais, renda, malha e contraste.</p>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section id="marca" class="about-section section-reveal">
+      <div class="about-visual">
+        <img src="assets/images/producto-8-marumbe.jpg" alt="Top Marumbé com patchwork preto e oncinha" />
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow">sobre a marca</p>
+        <h2>feito para quem veste presença, não tendência.</h2>
+        <p>
+          Marumbé nasce do garimpo e da transformação manual: peças únicas, custom, upcycle e acabamento artesanal. Cada roupa carrega uma identidade própria, feminina, escura e autoral.
+        </p>
+
+        <div class="about-list" aria-label="Conceitos da marca">
+          <span>one of one</span>
+          <span>feito à mão</span>
+          <span>brecho autoral</span>
+          <span>rework</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="closing-section section-reveal">
+      <p class="eyebrow">preview e-commerce</p>
+      <h2>drop limitado, leitura editorial.</h2>
+      <p>Uma vitrine limpa para vender sem perder o clima de marca: mais atmosfera, menos catálogo massivo.</p>
+      <a class="btn secondary" href="#pecas">rever peças</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Marumbé / peças únicas</p>
+    <a href="#inicio">voltar ao topo</a>
+  </footer>
+
+  <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-backdrop" type="button" data-close-modal aria-label="Fechar detalhe"></button>
+    <article class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Fechar">x</button>
+      <img id="modalImage" src="" alt="" />
+      <div class="modal-copy">
+        <p id="modalTag" class="eyebrow"></p>
+        <h3 id="modalTitle"></h3>
+        <p id="modalPrice" class="modal-price"></p>
+        <p id="modalDescription"></p>
+        <a class="btn primary" href="#contato" data-close-modal>consultar peça</a>
+      </div>
+    </article>
+  </div>
+
+  <script src="script.js" charset="UTF-8"></script>
+</body>
+</html>
